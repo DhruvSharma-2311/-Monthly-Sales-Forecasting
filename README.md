@@ -1,2 +1,1 @@
-# -Monthly-Sales-Forecasting
-Monthly Sales Forecasting using Python
+The forecasting and preprocessing code is kept in app.py to make this first project easier to understand. This folder is included for the suggested project structure.
