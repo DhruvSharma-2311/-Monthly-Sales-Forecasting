@@ -1,3 +1,4 @@
+from pathlib import Path
 import streamlit as st
 import pandas as pd
 import numpy as np
@@ -17,7 +18,8 @@ st.info("The included CSV is illustrative/sample data created for this project. 
 
 @st.cache_data
 def load_sample():
-    return pd.read_csv("data/monthly_sales.csv")
+    file_path = Path(__file__).parent / "monthly_sales.csv"
+    return pd.read_csv(file_path)
 
 uploaded = st.sidebar.file_uploader("Upload your own CSV (Date and Sales columns)", type=["csv"])
 if uploaded is not None:
